@@ -1,0 +1,23 @@
+# ---- Private keys and secrets: NEVER upload ----
+keys/*
+!keys/.gitkeep
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+.env
+
+# ---- Generated demo outputs (ciphertexts, bundles, decrypted files) ----
+results/demo_output/
+
+# ---- Python and tool clutter ----
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# ---- Editor and OS clutter ----
+.vscode/
+.idea/
+*.swp

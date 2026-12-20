@@ -1,0 +1,8 @@
+{
+  "keys_dir": "keys",
+  "default_key_size": 2048,
+  "allowed_key_sizes": [2048, 3072, 4096],
+  "hash_algorithm": "SHA-256",
+  "users": ["dua", "samar", "rabia"],
+  "note": "Example only. Synthetic test users. No private keys or secrets here."
+}
