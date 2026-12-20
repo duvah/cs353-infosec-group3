@@ -1,0 +1,31 @@
+CS 353 Information Security - Group 03 - SYNTHETIC TEST FILE
+=============================================================
+From: Dua (sender)        To: Samar (receiver)
+Purpose: test file larger than 190 bytes, used to show that direct
+RSA-OAEP encryption refuses it and Hybrid AES-256-GCM + RSA handles it.
+All content below is made up for testing. No real data.
+
+Section 1 - Meeting notes (synthetic)
+- Lab demo rehearsal on Monday at 5 PM in the CS lab.
+- Dua generates keys, Samar verifies signatures, Rabia plays the attacker.
+- Every tampering attempt must fail cleanly with a clear message.
+
+Section 2 - Checklist (synthetic)
+[x] Key generation with chmod 600 on private keys
+[x] RSA-OAEP SHA-256 for short messages (max 190 bytes on RSA-2048)
+[x] RSA-PSS SHA-256 signatures with tamper detection
+[ ] Hybrid encryption for files of any size
+[ ] Key directory with SHA-256 fingerprints
+[ ] Self-signed X.509 certificate (educational only)
+
+Section 3 - Filler text to make the file bigger
+The quick brown fox jumps over the lazy dog. 0123456789
+The quick brown fox jumps over the lazy dog. 0123456789
+The quick brown fox jumps over the lazy dog. 0123456789
+The quick brown fox jumps over the lazy dog. 0123456789
+The quick brown fox jumps over the lazy dog. 0123456789
+The quick brown fox jumps over the lazy dog. 0123456789
+The quick brown fox jumps over the lazy dog. 0123456789
+The quick brown fox jumps over the lazy dog. 0123456789
+
+End of synthetic test file.
