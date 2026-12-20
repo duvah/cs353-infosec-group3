@@ -1,0 +1,20 @@
+{
+  "dua": {
+    "fingerprint_sha256": "d94b01e14b54289f4d78d744b81b48763edaab9159c5135022525f40f0b248bf",
+    "key_size": 2048,
+    "public_key_path": "keys/dua_public.pem",
+    "registered_at": "2026-12-20T14:42:09+00:00"
+  },
+  "rabia": {
+    "fingerprint_sha256": "7a56d3f58554aa23b6f84d32187d88a0e7d65a58bad3d1419a08f90f792afc98",
+    "key_size": 2048,
+    "public_key_path": "keys/rabia_public.pem",
+    "registered_at": "2026-12-20T14:42:09+00:00"
+  },
+  "samar": {
+    "fingerprint_sha256": "c87e79a4ab0647c600ea5d830d22aa97c23dad6a239ea323c5342b72b678a386",
+    "key_size": 2048,
+    "public_key_path": "keys/samar_public.pem",
+    "registered_at": "2026-12-20T14:42:09+00:00"
+  }
+}
