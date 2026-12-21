@@ -1,7 +1,7 @@
 # RSA-Based Secure Communication and Digital Signature System
 
-**CS 353 Information Security, Fall 2026, Group 03**
-Department of Computer Science, NUST Balochistan Campus (NBC), Quetta
+**CS 353 Information Security, Fall 2026, Group 03**<br>
+Department of Computer Science, NUST Balochistan Campus (NBC), Quetta<br>
 Course Instructor: Mr. Ubaid Ullah · Lab Engineer: Engr. Muhammad Abid Hussain
 
 | Member | CMS ID | Role |
