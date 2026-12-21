@@ -1,0 +1,46 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.7, pytest-9.2.0, pluggy-1.7.0 -- /home/duvah-sameen/cs353-infosec-group3/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/duvah-sameen/cs353-infosec-group3
+configfile: pytest.ini
+testpaths: tests
+collecting ... collected 36 items
+
+tests/test_rsa_system.py::test_keygen_supported_sizes[2048] PASSED       [  2%]
+tests/test_rsa_system.py::test_keygen_supported_sizes[3072] PASSED       [  5%]
+tests/test_rsa_system.py::test_keygen_supported_sizes[4096] PASSED       [  8%]
+tests/test_rsa_system.py::test_keygen_rejects_weak_size PASSED           [ 11%]
+tests/test_rsa_system.py::test_private_key_file_is_chmod_600 PASSED      [ 13%]
+tests/test_rsa_system.py::test_passphrase_right_loads_wrong_refused PASSED [ 16%]
+tests/test_rsa_system.py::test_fingerprint_matches_openssl PASSED        [ 19%]
+tests/test_rsa_system.py::test_oaep_encrypt_decrypt_roundtrip PASSED     [ 22%]
+tests/test_rsa_system.py::test_oaep_is_randomized PASSED                 [ 25%]
+tests/test_rsa_system.py::test_max_plaintext_formula[2048-190] PASSED    [ 27%]
+tests/test_rsa_system.py::test_max_plaintext_formula[3072-318] PASSED    [ 30%]
+tests/test_rsa_system.py::test_max_plaintext_formula[4096-446] PASSED    [ 33%]
+tests/test_rsa_system.py::test_exactly_190_bytes_allowed_191_rejected PASSED [ 36%]
+tests/test_rsa_system.py::test_tampered_ciphertext_fails PASSED          [ 38%]
+tests/test_rsa_system.py::test_wrong_private_key_fails PASSED            [ 41%]
+tests/test_rsa_system.py::test_garbage_ciphertext_fails PASSED           [ 44%]
+tests/test_rsa_system.py::test_valid_signature_verifies PASSED           [ 47%]
+tests/test_rsa_system.py::test_tampered_message_after_signing_fails PASSED [ 50%]
+tests/test_rsa_system.py::test_tampered_signature_fails PASSED           [ 52%]
+tests/test_rsa_system.py::test_wrong_public_key_fails PASSED             [ 55%]
+tests/test_rsa_system.py::test_garbage_signature_fails_without_crash PASSED [ 58%]
+tests/test_rsa_system.py::test_hybrid_roundtrip_large_file PASSED        [ 61%]
+tests/test_rsa_system.py::test_bundle_contains_no_plaintext_or_aes_key PASSED [ 63%]
+tests/test_rsa_system.py::test_hybrid_tampered_field_fails[ciphertext_and_tag] PASSED [ 66%]
+tests/test_rsa_system.py::test_hybrid_tampered_field_fails[nonce] PASSED [ 69%]
+tests/test_rsa_system.py::test_hybrid_tampered_field_fails[encrypted_key] PASSED [ 72%]
+tests/test_rsa_system.py::test_hybrid_tampered_field_fails[original_filename] PASSED [ 75%]
+tests/test_rsa_system.py::test_hybrid_wrong_private_key_fails PASSED     [ 77%]
+tests/test_rsa_system.py::test_hybrid_damaged_bundle_fails PASSED        [ 80%]
+tests/test_rsa_system.py::test_register_and_verify PASSED                [ 83%]
+tests/test_rsa_system.py::test_directory_refuses_private_key PASSED      [ 86%]
+tests/test_rsa_system.py::test_swapped_key_file_detected PASSED          [ 88%]
+tests/test_rsa_system.py::test_unknown_user_not_found PASSED             [ 91%]
+tests/test_rsa_system.py::test_certificate_fields PASSED                 [ 94%]
+tests/test_rsa_system.py::test_certificate_self_signature_valid PASSED   [ 97%]
+tests/test_rsa_system.py::test_fake_self_signed_cert_shows_trust_gap PASSED [100%]
+
+============================== 36 passed in 2.29s ==============================
