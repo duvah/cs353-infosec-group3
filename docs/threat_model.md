@@ -38,7 +38,7 @@ the machine's random number generator (`os.urandom`) is secure.
 |---|---|---|---|---|---|
 | T1 | Eavesdropping | Information disclosure | Reads the ciphertext in transit | RSA-OAEP (SHA-256) for messages; AES-256-GCM for files, AES key wrapped with RSA-OAEP | Ciphertext is random Base64; same message encrypts differently each time |
 | T2 | Ciphertext tampering | Tampering | Flips one bit of a ciphertext | OAEP padding check; one generic decryption error | Menu option 11, pytest |
-| T3 | Message or signature tampering | Tampering | Edits the signed message or the signature | RSA-PSS with SHA-256: any change fails verification | Option 11, `openssl pkeyutl -verify` fails |
+| T3 | Message or signature tampering | Tampering | Edits the signed message or the signature | RSA-PSS with SHA-256: any change fails verification | Option 11, `openssl dgst -verify` fails |
 | T4 | File bundle tampering | Tampering | Changes ciphertext, tag, nonce, encrypted key or filename in the JSON | AES-GCM tag covers ciphertext and filename (AAD); wrong key or nonce fails the tag | 5 bundle attacks rejected |
 | T5 | Impersonation with a different key | Spoofing | Signs as "Dua" with Rabia's private key | Verification uses Dua's registered public key, so it fails | Option 11 |
 | T6 | Public key swap (MITM) | Spoofing | Replaces `samar_public.pem` with another key | Key directory stores SHA-256 fingerprints and re-checks them before every use | `key_directory` MISMATCH |
