@@ -1,0 +1,28 @@
+test,key_size,payload_bytes,operation,avg_ms,runs,note
+keysize,2048,0,key generation,45.356,3,
+keysize,2048,100,OAEP encrypt,0.059,50,
+keysize,2048,100,OAEP decrypt,0.391,50,
+keysize,2048,100,PSS sign,0.344,50,
+keysize,2048,100,PSS verify,0.044,50,
+keysize,2048,0,max OAEP plaintext,N/A,0,190 bytes
+keysize,3072,0,key generation,336.189,3,
+keysize,3072,100,OAEP encrypt,0.095,50,
+keysize,3072,100,OAEP decrypt,1.068,50,
+keysize,3072,100,PSS sign,1.141,50,
+keysize,3072,100,PSS verify,0.128,50,
+keysize,3072,0,max OAEP plaintext,N/A,0,318 bytes
+keysize,4096,0,key generation,716.476,3,
+keysize,4096,100,OAEP encrypt,0.099,50,
+keysize,4096,100,OAEP decrypt,2.035,50,
+keysize,4096,100,PSS sign,1.995,50,
+keysize,4096,100,PSS verify,0.114,50,
+keysize,4096,0,max OAEP plaintext,N/A,0,446 bytes
+payload,2048,100,direct RSA-OAEP,0.031,50,
+payload,2048,100,hybrid encrypt,0.170,50,
+payload,2048,100,hybrid decrypt,0.487,50,
+payload,2048,10240,direct RSA-OAEP,N/A,0,REFUSED: 10 KB > 190-byte limit
+payload,2048,10240,hybrid encrypt,0.189,50,
+payload,2048,10240,hybrid decrypt,0.574,50,
+payload,2048,1048576,direct RSA-OAEP,N/A,0,REFUSED: 1 MB > 190-byte limit
+payload,2048,1048576,hybrid encrypt,9.643,10,
+payload,2048,1048576,hybrid decrypt,6.864,10,
